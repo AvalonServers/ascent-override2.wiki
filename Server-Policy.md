@@ -1,5 +1,9 @@
 This server policy is an extension of the server ruleset intended to address "civil" disputes.
 
+### Performance
+
+1. Players should make an effort to ensure that the builds they create do not cause any performance problems to the server. Performance-heavy regions that only cause clientside lag are permissible, as long as they are greater than 2500 blocks away from populated areas.
+
 ### Chunk Loading
 
 1. The only permitted mechanism of keeping chunks continuously loaded is Kibe Chunk Loaders.
