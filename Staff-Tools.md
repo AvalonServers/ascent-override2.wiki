@@ -1,19 +1,31 @@
 This is a list of available mods on the server that are potentially useful to staff.
 
 - [AntiXray](https://modrinth.com/mod/anti-xray)
+    - Helps prevent client-side xray tools from functioning
 - [BanHammer](https://modrinth.com/mod/banhammer)
+    - Allows staff members to perm/temp ban, mute, or kick. Accessible with `/banhammer`.
 - [BlueMap](https://modrinth.com/mod/bluemap)
-- [Building Wands](https://modrinth.com/mod/building-wands)
+    - Externally accessible world map.
 - [Damage Incorporated](https://modrinth.com/mod/damage-incorporated)
+    - Allows granular configuration of `mobGriefing`. This in particular is used to allow villagers to continue farming.
 - [FabricHomes](https://modrinth.com/mod/fabrichomes)
+    - Allows players to set and teleport to different homes. This command is currently restricted pending evaluation.
 - [FabricTPA](https://modrinth.com/mod/fabrictpa)
+    - Allows players to request a teleport to one another. This command is currently restricted pending evaluation.
 - [FabricWarps](https://modrinth.com/mod/fabricwarps)
+    - Allows players to teleport to a set of defined warps. This command is currently restricted pending evaluation.
 - [Fastback](https://modrinth.com/mod/fastback)
+    - Server backup command. Accessible with `/backup`.
 - [Holograms](https://modrinth.com/mod/holograms)
+    - Allows the creation of floating hologram text. Accessible with `/holograms`.
 - [InvView](https://modrinth.com/mod/invview)
+    - Allows staff to see player inventories. Accessible with `/view`.
 - [Ledger](https://modrinth.com/mod/ledger)
+    - CoreProtect equivalent, allows staff to see what players did what actions to a block. Accessible with `/ledger`.
 - [Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica)
+    - Allows saving or restoring areas as schematics. Accessible with the `M+C` hotkey.
 - [LuckPerms](https://modrinth.com/mod/luckperms)
+    - Permission mod. Accessible with `/lp`.
 - [MapFrontiers](https://www.curseforge.com/minecraft/mc-mods/mapfrontiers)
 - [Rules](https://modrinth.com/mod/rules)
 - [Styled Chat](https://modrinth.com/mod/styled-chat)
