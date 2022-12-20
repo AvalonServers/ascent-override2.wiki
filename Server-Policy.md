@@ -19,3 +19,7 @@ If a moderator determines that a player is in violation of this policy, they can
 1. Builds must be realistic. This means - as in real life - your construction should demonstrate believable structural integrity. Floating builds are a no-no, excluding wholly floating constructions held up by magical or technological mechanisms.
 2. Builds should be detailed and kept tidy. This is a less important point, but still something that should be kept in mind.
 3. Style Conformance. Don't deviate from the building style in a styled area, unless a lore-friendly reason is given.
+
+### Miscellaneous
+
+1. Only good faith plural systems are authorised to use Switchy and related commands. Abuse of this mod for non-plural-related purposes, such as cheating, will result in disciplinary action as covered under Rule 5 (in-game exploits).
