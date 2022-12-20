@@ -16,6 +16,6 @@ All builds on the server's main dimension, except interiors of private bases and
 
 If a moderator determines that a player is in violation of this policy, they can be asked to remediate their build. If they do not comply, moderators are empowered to remove their build and place the construction materials in a chest. 
 
-1. Builds must be realistic. This means - as in real life - your construction should have a believable show of structural integrity. Floating builds are a no-no, excluding wholly floating constructions held up by magical or technological mechanisms.
+1. Builds must be realistic. This means - as in real life - your construction should demonstrate believable structural integrity. Floating builds are a no-no, excluding wholly floating constructions held up by magical or technological mechanisms.
 2. Builds should be detailed and kept tidy. This is a less important point, but still something that should be kept in mind.
 3. Style Conformance. Don't deviate from the building style in a styled area, unless a lore-friendly reason is given.
